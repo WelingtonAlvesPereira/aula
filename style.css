@@ -3,3 +3,33 @@
     padding: 0;
     box-sizing: border-box;
 }
+
+
+section{
+     display: grid;
+     grid-template-areas: 
+     "A A A"
+     "B B C"
+     "D D D";
+    height: 100vh;
+}
+
+
+header{
+    grid-column: A;
+}
+
+main{
+    grid-column: B;
+}
+
+footer{
+    grid-column: D;
+}
+
+header,main,aside,footer{
+    border: 2px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
